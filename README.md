@@ -1,6 +1,6 @@
 # VoxelMon website
 
-The site at https://karagra.github.io/: home page, news and gallery. The privacy policy and terms of service are in [voxelmon-legal](https://github.com/Karagra/voxelmon-legal) (https://karagra.github.io/voxelmon-legal/).
+The site at https://karagra.github.io/: home page, news and gallery. The privacy policy, terms of service and server terms are in [voxelmon-legal](https://github.com/Karagra/voxelmon-legal) (https://karagra.github.io/voxelmon-legal/).
 
 ## Adding a news post
 
